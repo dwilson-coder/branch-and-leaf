@@ -4,7 +4,7 @@ An interactive, responsive guide to the Document Object Model. Explore a real DO
 
 Built with plain HTML, CSS and JavaScript. No frameworks, no build step.
 
-![DOM tree illustration](images/dom-tree.svg)
+![Branch & Leaf screenshot: hero, selector highlighter, HTML editor, DOM tree and node inspector](images/screenshot.png)
 
 ## Features
 
@@ -52,7 +52,9 @@ dom-tree/
 ├── app.js              Mobile menu, tree rendering, inspector, selector tools
 ├── favicon.svg         Browser tab icon
 └── images/
-    └── dom-tree.svg    Hero illustration
+    ├── dom-tree.svg    Hero illustration
+    ├── screenshot.png  README screenshot
+    └── og-image.png    1200×630 social sharing image
 ```
 
 ## How it works
